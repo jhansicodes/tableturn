@@ -24,7 +24,7 @@ The initial backend setup includes:
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/jhansicodes/tableturn.git
+git clone https://github.com/saiaditya0211-ai/tableturn.git
 cd tableturn
 ```
 
@@ -105,6 +105,46 @@ tableturn/
 
 ## Staging Deployment
 
-Platform: Render
+The TableTurn backend is deployed on Render using Docker.
 
-Staging URL: Pending deployment.
+- **Service Name:** tableturn-staging
+- **Hosting Platform:** Render
+- **Deployment Branch:** main
+- **Runtime:** Docker
+- **Node.js Version:** 22
+- **Backend Framework:** Express with TypeScript
+- **Auto-Deploy:** Enabled
+
+### Staging URL
+
+https://tableturn-staging-lcd9.onrender.com
+
+### Health Check Endpoint
+
+https://tableturn-staging-lcd9.onrender.com/health
+
+### Verify Deployment
+
+```bash
+curl -i https://tableturn-staging-lcd9.onrender.com/health
+```
+
+Expected HTTP Status: `200 OK`
+
+Expected Response:
+
+```json
+{
+  "ok": true
+}
+```
+
+### Deployment Status
+
+- Local backend: Verified
+- Docker build and container: Verified
+- Docker health check: Passed
+- Render staging deployment: Successful
+- Public health endpoint: Verified
+
+Note: The staging service uses Render's free instance and may take additional time to respond after a period of inactivity.
